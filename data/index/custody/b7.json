@@ -1,1 +1,1 @@
-{"schema":"chisel-custody-shard-v1","year":2025,"prefix":"b7","records":[]}
+{"schema":"chisel-custody-shard-v1","year":2025,"prefix":"b7","records":[{"coin":"evm","txid":"b71e85db9e8c061e822b60c2ec5f27843b2c3f46a71188517a8cb6d1a894eead","paths":["transactions/evm/137/71371/71371795/b71e85db9e8c061e822b60c2ec5f27843b2c3f46a71188517a8cb6d1a894eead.json"]}]}
