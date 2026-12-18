@@ -1,1 +1,1 @@
-{"schema":"chisel-custody-shard-v1","year":2025,"prefix":"d6","pathBase":"root","records":[]}
+{"schema":"chisel-custody-shard-v1","year":2025,"prefix":"d6","pathBase":"root","records":[{"coin":"ecash","txid":"d6f9c14b6ec82708ff7d573f3809dc73becb12150cea8f6f717e8ff15a757e4a","paths":["xec/918/918793/d6f9c14b6ec82708ff7d573f3809dc73becb12150cea8f6f717e8ff15a757e4a.tx"],"archivePathBase":"root"}]}
