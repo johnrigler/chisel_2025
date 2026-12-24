@@ -107,7 +107,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "${{ steps.source.outputs.layout }}" == v2 ]]; then
-            REV="5892bc6b1af27d0f55695a7df645509e22dec000"
+            REV="81b11fee885618a14d48db2961d8e8493b874f57"
           else
             REV="3845a81d367192ec493cbd6b5445555dfd7411c7"
           fi
@@ -124,6 +124,12 @@ jobs:
           sparse-checkout: |
             tools/archive_browse.py
             tools/archive_v2_pages.py
+            tools/content_guard.py
+            js/chisel.content-guard.js
+            js/chisel.evm.decode.js
+            js/chisel.portal.html.js
+            js/chisel.youtube-player.js
+            js/chisel.vocaroo.js
             tools/test_archive_v2_pages.py
             js/chisel.archive.v2.js
             js/chisel.utxo.wire.js
@@ -149,8 +155,8 @@ jobs:
           from pathlib import Path
           
           CORE_REPOSITORY = "johnrigler/chisel"
-          CORE_REF = "5892bc6b1af27d0f55695a7df645509e22dec000"
-          CORE_VERSION = "2.10.50"
+          CORE_REF = "81b11fee885618a14d48db2961d8e8493b874f57"
+          CORE_VERSION = "2.11.28"
           LAYOUT = {"schema": "chisel-archive-layout-v2", "pathBase": "root"}
           
           
